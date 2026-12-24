@@ -7,7 +7,7 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "en-US"
+locale                   : "en-GB"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Zhengpei Xu"
 title_separator          : "-"
@@ -24,7 +24,7 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Zhengpei(Pippin) Xu"
+  name             : "Zhengpei (Pippin) Xu"
   pronouns         : "徐政培<br/>he/him"  
   bio              : "Research Assistant at Tongji University<br/>MRes (Distinction), UCL CASA"
   location         : "Shanghai, China"
