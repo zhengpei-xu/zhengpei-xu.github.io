@@ -241,6 +241,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .author__avatar img {
+  border-radius: 0;
+
   @include breakpoint($large) {
     padding: 0;
     border: 0;
