@@ -14,14 +14,8 @@ $paragraph-indent           : false; // true, false (default)
 $indent-var                 : 1.3em;
 
 /* System typefaces */
-/* Document typeface, taken from the design portfolio:
-   Garamond (EB Garamond, self-hosted) for Latin text, Songti (宋体) for Chinese.
-   Times New Roman, the RP/PS/CV face, is the fallback.
-   The theme's hard-coded $sans-serif uses are pointed at the same stack, so the
-   whole site sets in one face. */
-$document-font              : "EB Garamond", Garamond, "Adobe Garamond Pro", "Times New Roman", Times, "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
-$serif                      : $document-font;
-$sans-serif                 : $document-font;
+$serif                      : Georgia, Times, serif;
+$sans-serif                 : -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
 $monospace                  : Monaco, Consolas, "Lucida Console", monospace;
 
 /* Sans serif typefaces */
@@ -47,7 +41,7 @@ $type-size-8                : 0.625em;  // ~10px
 
 $global-font-family         : $sans-serif;
 $header-font-family         : $sans-serif;
-$caption-font-family        : $document-font;
+$caption-font-family        : $serif;
 
 /* ==========================================================================
    Breakpoints

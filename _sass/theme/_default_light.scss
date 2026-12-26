@@ -2,7 +2,7 @@
     DEFAULT THEME - LIGHT VERSION
     ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #008080;   // teal, as \hypersetup{urlcolor=teal} in the RP
+$primary-color              : #161616;
 $gray                       : #7a8288;
 $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
@@ -11,7 +11,7 @@ $lighter-gray               : mix(#fff, $gray, 90%);
 
 /* Color codes used for the site */
 $danger-color               : #ee5f5b;
-$info-color                 : #008080;
+$info-color                 : #2f7f93;
 $notice-color               : #7a8288;
 $success-color              : #62c462;
 $warning-color              : #f89406;
@@ -31,18 +31,18 @@ $sidebar-screen-min-width   : 1024px;
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #fff;
     --global-footer-bg-color            : #fff;
-    --global-border-color               : #bfbfbf;   // rulegrey in the RP
-    --global-dark-border-color          : #000;
+    --global-border-color               : #e2e2e2;
+    --global-dark-border-color          : #c8c8c8;
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
-    --global-link-color                 : #008080;
-    --global-link-color-hover           : #005f5f;
-    --global-link-color-visited         : #008080;
-    --global-masthead-link-color        : #000;
-    --global-masthead-link-color-hover  : #008080;
-    --global-text-color                 : #000;
-    --global-text-color-light           : #404040;   // metagrey in the RP
+    --global-link-color                 : #161616;
+    --global-link-color-hover           : #666;
+    --global-link-color-visited         : #161616;
+    --global-masthead-link-color        : #666;
+    --global-masthead-link-color-hover  : #161616;
+    --global-text-color                 : #161616;
+    --global-text-color-light           : #666;
     --global-thead-color                : #{$lighter-gray};
 }
 
