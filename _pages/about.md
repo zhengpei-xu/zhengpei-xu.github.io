@@ -37,4 +37,6 @@ Opportunities
 =============
 I am open to PhD opportunities and research assistant positions in sustainable transportation, cycling infrastructure, road safety analysis, and spatial data science.
 
+---
 
+I am also an active street photographer; see my [photographs](https://zhengpei-xu.github.io/photography/).
